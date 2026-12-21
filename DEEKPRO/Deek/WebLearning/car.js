@@ -26,3 +26,5 @@ function showSlides(n) {
   // Display the active slide
   slides[slideIndex].style.display = "block";  
 }
+
+window.setInterval(() => moveSlide(1), 3000);
