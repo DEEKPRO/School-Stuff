@@ -1,0 +1,20 @@
+body {
+    background-color: #f0f0f0;
+    color: #333;
+    font-family:'Lucida Sans';
+}
+h1 {
+    color: #444;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+button {
+    background-color: #4CAF50;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #255727;
+}
